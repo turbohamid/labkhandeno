@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لبخند نو | کلینیک دندانپزشکی</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap');
+        
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+        }
+        
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), url('https://picsum.photos/id/1015/1920/1080');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            right: 0;
+            background-color: #0ea5e9;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover:after {
+            width: 100%;
+            right: auto;
+            left: 0;
+        }
+        
+        .smile-icon {
+            animation: smile 3s infinite;
+        }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-800">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-sky-500 rounded-full flex items-center justify-center text-white text-3xl smile-icon">
+                    😊
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold text-sky-600">لبخند نو</h1>
+                    <p class="text-xs text-zinc-500 -mt-1">کلینیک دندانپزشکی</p>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 text-base">
+                <a href="#home" class="nav-link font-medium hover:text-sky-600">خانه</a>
+                <a href="#services" class="nav-link font-medium hover:text-sky-600">خدمات</a>
+                <a href="#about" class="nav-link font-medium hover:text-sky-600">درباره ما</a>
+                <a href="#team" class="nav-link font-medium hover:text-sky-600">تیم پزشکی</a>
+                <a href="#contact" class="nav-link font-medium hover:text-sky-600">تماس با ما</a>
+            </div>
+            
+            <div class="flex items-center gap-4">
+                <a href="#contact" 
+                   class="bg-sky-600 hover:bg-sky-700 text-white px-6 py-3 rounded-full font-medium transition-all flex items-center gap-2">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>نوبت بگیرید</span>
+                </a>
+                <button onclick="toggleMobileMenu()" class="md:hidden text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t py-4">
+            <div class="flex flex-col px-6 gap-4 text-lg">
+                <a href="#home" class="py-2">خانه</a>
+                <a href="#services" class="py-2">خدمات</a>
+                <a href="#about" class="py-2">درباره ما</a>
+                <a href="#team" class="py-2">تیم پزشکی</a>
+                <a href="#contact" class="py-2">تماس با ما</a>
+                <a href="#contact" class="bg-sky-600 text-white py-3 px-6 rounded-full text-center mt-4">نوبت بگیرید</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center text-white">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-6xl md:text-7xl font-bold leading-tight mb-6">
+                    لبخندت رو نو کن!
+                </h2>
+                <p class="text-2xl mb-10 text-sky-100">
+                    کلینیک دندانپزشکی لبخند نو — جایی که لبخند شما متولد می‌شود
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact" 
+                       class="bg-white text-sky-700 hover:bg-sky-100 px-10 py-5 rounded-2xl text-xl font-semibold flex items-center justify-center gap-3 transition-all">
+                        <i class="fas fa-phone"></i>
+                        همین حالا نوبت بگیر
+                    </a>
+                    <a href="#services" 
+                       class="border-2 border-white hover:bg-white/10 px-10 py-5 rounded-2xl text-xl font-semibold transition-all">
+                        خدمات ما
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-20 flex justify-center gap-8 text-sm">
+                <div class="text-center">
+                    <div class="text-4xl font-bold">۱۰۰۰+</div>
+                    <div class="text-sky-200">بیمار راضی</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold">۱۵+</div>
+                    <div class="text-sky-200">سال تجربه</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold">۹۸٪</div>
+                    <div class="text-sky-200">رضایت</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-4xl"></i>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="inline-block bg-sky-100 text-sky-600 px-4 py-1 rounded-full text-sm font-medium">خدمات ما</span>
+                <h2 class="text-5xl font-bold mt-4">در لبخند نو، لبخندتان را بازسازی می‌کنیم</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white border border-zinc-100 rounded-3xl overflow-hidden">
+                    <div class="h-60 bg-[url('https://picsum.photos/id/1016/600/400')] bg-cover"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">ایمپلنت دندان</h3>
+                        <p class="text-zinc-600 mb-6">جایگزینی دائمی و طبیعی برای دندان‌های از دست رفته با تکنولوژی روز اروپا.</p>
+                        <div class="text-sky-600 font-medium flex items-center gap-2">
+                            <span>جزئیات بیشتر</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-white border border-zinc-100 rounded-3xl overflow-hidden">
+                    <div class="h-60 bg-[url('https://picsum.photos/id/201/600/400')] bg-cover"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">ارتودنسی و اینویزیلاین</h3>
+                        <p class="text-zinc-600 mb-6">اصلاح نامرتبی دندان‌ها بدون سیم و براکت با پلاک‌های شفاف.</p>
+                        <div class="text-sky-600 font-medium flex items-center gap-2">
+                            <span>جزئیات بیشتر</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-white border border-zinc-100 rounded-3xl overflow-hidden">
+                    <div class="h-60 bg-[url('https://picsum.photos/id/866/600/400')] bg-cover"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3">لمینت و بلیچینگ</h3>
+                        <p class="text-zinc-600 mb-6">سفید کردن و زیباسازی لبخند با لمینت سرامیکی و بلیچینگ حرفه‌ای.</p>
+                        <div class="text-sky-600 font-medium flex items-center gap-2">
+                            <span>جزئیات بیشتر</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contact" class="inline-flex items-center gap-3 bg-sky-600 text-white px-8 py-4 rounded-2xl hover:bg-sky-700 text-lg">
+                    همه خدمات را ببینید
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-24 bg-zinc-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <img src="https://picsum.photos/id/1005/800/600" alt="کلینیک لبخند نو" class="rounded-3xl shadow-xl">
+                </div>
+                <div>
+                    <h2 class="text-5xl font-bold leading-tight mb-8">لبخند نو، تجربه‌ای متفاوت از دندانپزشکی</h2>
+                    <p class="text-lg text-zinc-600 mb-8">
+                        کلینیک دندانپزشکی لبخند نو با بهره‌گیری از جدیدترین تجهیزات روز دنیا و تیمی مجرب از متخصصان، 
+                        خدمات دندانپزشکی را با بالاترین استانداردهای بین‌المللی ارائه می‌دهد.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-sky-100 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">🦷</div>
+                            <div>
+                                <h4 class="font-semibold text-xl">تجهیزات مدرن</h4>
+                                <p class="text-zinc-600">رادیوگرافی دیجیتال، لیزر دندان و اسکنر سه‌بعدی</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-sky-100 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">👨‍⚕️</div>
+                            <div>
+                                <h4 class="font-semibold text-xl">متخصصان مجرب</h4>
+                                <p class="text-zinc-600">دکترای تخصصی با بیش از ۱۵ سال تجربه</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-12 flex items-center gap-4 bg-white p-6 rounded-3xl shadow">
+                        <div class="text-5xl">⭐️</div>
+                        <div>
+                            <div class="font-bold text-2xl">۴.۹۸</div>
+                            <div class="text-zinc-500">میانگین امتیاز بیماران ما</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-bold">تیم لبخند نو</h2>
+                <p class="text-zinc-600 mt-4 text-xl">متخصصانی که به لبخند شما اهمیت می‌دهند</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-48 h-48 mx-auto rounded-3xl overflow-hidden mb-6 shadow-xl">
+                        <img src="https://picsum.photos/id/64/400/400" alt="دکتر رضایی" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-bold text-2xl">دکتر سارا رضایی</h4>
+                    <p class="text-sky-600">متخصص ایمپلنت و جراحی لثه</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-48 h-48 mx-auto rounded-3xl overflow-hidden mb-6 shadow-xl">
+                        <img src="https://picsum.photos/id/91/400/400" alt="دکتر احمدی" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-bold text-2xl">دکتر محمد احمدی</h4>
+                    <p class="text-sky-600">متخصص ارتودنسی و زیبایی</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-48 h-48 mx-auto rounded-3xl overflow-hidden mb-6 shadow-xl">
+                        <img src="https://picsum.photos/id/201/400/400" alt="دکتر کریمی" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-bold text-2xl">دکتر نازنین کریمی</h4>
+                    <p class="text-sky-600">متخصص کودکان و ترمیم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-sky-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">آنچه بیماران ما می‌گویند</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <div class="flex text-amber-400 mb-6">★★★★★</div>
+                    <p class="text-zinc-600 italic mb-8">"تجربه‌ای فوق‌العاده. از اولین لحظه ورود، احساس راحتی داشتم. ایمپلنت من بدون درد و خیلی سریع انجام شد."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-zinc-200 rounded-full"></div>
+                        <div>
+                            <div class="font-semibold">آرش محمدی</div>
+                            <div class="text-sm text-zinc-500">تهران</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <div class="flex text-amber-400 mb-6">★★★★☆</div>
+                    <p class="text-zinc-600 italic mb-8">"لمینت دندان‌هایم عالی شد. لبخندم کاملاً طبیعی و زیبا شده. تیم حرفه‌ای و محیط تمیز."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-zinc-200 rounded-full"></div>
+                        <div>
+                            <div class="font-semibold">زهرا حسینی</div>
+                            <div class="text-sm text-zinc-500">کرج</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <div class="flex text-amber-400 mb-6">★★★★★</div>
+                    <p class="text-zinc-600 italic mb-8">"برای ارتودنسی دخترم اینجا اومدیم. نتیجه خیلی بهتر از چیزی بود که انتظار داشتیم. خیلی ممنون."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-zinc-200 rounded-full"></div>
+                        <div>
+                            <div class="font-semibold">مهدی کریمی</div>
+                            <div class="text-sm text-zinc-500">مشهد</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <div class="bg-gradient-to-r from-sky-600 to-sky-700 py-16 text-white">
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <h2 class="text-4xl font-bold mb-4">آماده‌اید لبخندتان را تغییر دهید؟</h2>
+            <p class="text-xl mb-10">اولین مشاوره رایگان برای شما رزرو شده است</p>
+            <a href="#contact" 
+               class="inline-flex bg-white text-sky-700 hover:bg-sky-100 transition-all px-12 py-6 rounded-3xl text-2xl font-semibold items-center gap-4">
+                رزرو نوبت رایگان
+                <i class="fas fa-arrow-left text-3xl"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-5xl font-bold mb-8">با ما در ارتباط باشید</h2>
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <div class="w-14 h-14 bg-sky-100 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">📍</div>
+                            <div>
+                                <div class="font-semibold text-xl">آدرس</div>
+                                <div class="text-zinc-600">تهران، خیابان ولیعصر، پلاک ۱۲۳۴، ساختمان لبخند نو</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="w-14 h-14 bg-sky-100 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">📞</div>
+                            <div>
+                                <div class="font-semibold text-xl">تلفن</div>
+                                <a href="tel:02112345678" class="text-sky-600 hover:underline">۰۲۱-۱۲۳۴۵۶۷۸</a>
+                            </div>
+                        </div>
+                        <div class="flex gap-6">
+                            <div class="w-14 h-14 bg-sky-100 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">⏰</div>
+                            <div>
+                                <div class="font-semibold text-xl">ساعات کاری</div>
+                                <div class="text-zinc-600">شنبه تا چهارشنبه: ۹ صبح تا ۸ شب<br>پنجشنبه: ۹ صبح تا ۴ عصر</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <form id="contactForm" onsubmit="handleSubmit(event)" class="bg-zinc-50 p-10 rounded-3xl">
+                    <div class="grid grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">نام و نام خانوادگی</label>
+                            <input type="text" id="name" required
+                                   class="w-full px-5 py-4 rounded-2xl border border-zinc-200 focus:border-sky-500 outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">شماره تلفن</label>
+                            <input type="tel" id="phone" required
+                                   class="w-full px-5 py-4 rounded-2xl border border-zinc-200 focus:border-sky-500 outline-none">
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6">
+                        <label class="block text-sm font-medium mb-2">نوع خدمات مورد نظر</label>
+                        <select id="service" 
+                                class="w-full px-5 py-4 rounded-2xl border border-zinc-200 focus:border-sky-500 outline-none">
+                            <option value="">انتخاب کنید</option>
+                            <option value="implant">ایمپلنت</option>
+                            <option value="orthodontics">ارتودنسی</option>
+                            <option value="laminate">لمینت و زیبایی</option>
+                            <option value="general">معاینه عمومی</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mt-6">
+                        <label class="block text-sm font-medium mb-2">پیام شما</label>
+                        <textarea id="message" rows="5"
+                                  class="w-full px-5 py-4 rounded-3xl border border-zinc-200 focus:border-sky-500 outline-none resize-none"></textarea>
+                    </div>
+                    
+                    <button type="submit"
+                            class="mt-10 w-full bg-sky-600 hover:bg-sky-700 text-white py-5 rounded-3xl text-xl font-semibold transition-all">
+                        ارسال پیام و درخواست نوبت
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-zinc-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-12 h-12 bg-sky-500 rounded-full flex items-center justify-center text-4xl">😊</div>
+                        <div class="text-3xl font-bold">لبخند نو</div>
+                    </div>
+                    <p class="text-zinc-400">لبخند شما، افتخار ماست.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-6 text-lg">خدمات</h4>
+                    <ul class="space-y-3 text-zinc-400">
+                        <li>ایمپلنت دندان</li>
+                        <li>ارتودنسی نامرئی</li>
+                        <li>لمینت سرامیکی</li>
+                        <li>بلیچینگ</li>
+                        <li>درمان ریشه</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-6 text-lg">لینک‌ها</h4>
+                    <ul class="space-y-3 text-zinc-400">
+                        <li><a href="#" class="hover:text-white">درباره ما</a></li>
+                        <li><a href="#" class="hover:text-white">تیم پزشکی</a></li>
+                        <li><a href="#" class="hover:text-white">مقالات</a></li>
+                        <li><a href="#" class="hover:text-white">سوالات متداول</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-6 text-lg">ارتباط با ما</h4>
+                    <div class="flex gap-6 text-3xl text-zinc-400">
+                        <i class="fab fa-instagram hover:text-white cursor-pointer"></i>
+                        <i class="fab fa-telegram hover:text-white cursor-pointer"></i>
+                        <i class="fab fa-whatsapp hover:text-white cursor-pointer"></i>
+                    </div>
+                    <p class="mt-8 text-sm text-zinc-500">© ۱۴۰۵ کلینیک دندانپزشکی لبخند نو</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Tailwind script already included
+        
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+        
+        function handleSubmit(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            
+            if (name) {
+                alert(`✅ ${name} عزیز، درخواست شما با موفقیت ثبت شد.\n\nبه زودی با شما تماس خواهیم گرفت.`);
+                e.target.reset();
+            }
+        }
+        
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                if (this.getAttribute('href') !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+        
+        // Close mobile menu when clicking links
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobileMenu').classList.add('hidden');
+            });
+        });
+        
+        console.log('%c✅ لندینگ پیج لبخند نو با موفقیت ساخته شد!', 'color: #0ea5e9; font-size: 16px; font-weight: bold');
+    </script>
+</body>
+</html>
